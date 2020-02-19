@@ -52,7 +52,7 @@ Alle mødte op, dog kom Yusaf og Villy lidt forsent.
 
 **Referat for dagen:**
 Da VOP i denne uge er flyttet, har vi fået en ekstra dag (19/02) til at arbejde med projektet.
-Arbejdet i dag er gået med opstart af inceptionsdokumentet og snak om hvordan vi skal gribe den del an.
+Arbejdet i dag er gået med opstart af inceptionsdokumentet og snak om hvordan vi skal gribe den del an. Vi endte med at sidde lidt fast i opstarten af inceptionsdokumentet, da vi var i tvivl om hvordan nogle punkter i checklisten skulle udfyldes og at vi ikke havde lært hvordan man skriver en forretningsanalyse endnu.
 
 **Til næste gang:**
 Samme som for i går.
