@@ -1,0 +1,54 @@
+# Referat for 11-02-2020
+**Sted:**
+Ø22-508-1
+
+**Tidspunkt:**
+kl. 8:15 - 12:30
+
+**Tilstede:**
+Alle mødte op, dog kom Yusaf og Villy forsent. Armin kom også sent, men det skyldtes at han blev tilføjet sent til gruppen
+
+**Referat for dagen:**
+Hele gruppen mødte hinanden for første gang, samt blev introduceret til vejlederen, Henrik.
+På forhånd var gruppekontrakten og vejlederkontrakten lavet, som i dag blev gennemlæst og godkendt af hele gruppen. Efter gennemlæsning af projektcasen og møde med vejleder gik gruppen i gang med at lave dispositionen over projektforslag, som samlede vores foreløbige tanker om projektet.
+Gruppens repository på Github er også blevet sat op, med wiki til alle vigtige links. Logbogen er også påbegyndt.
+
+**Til næste tirsdag:**
+Udarbejd problemformulering og få godkendt projektforslaget.
+
+
+
+
+# Referat for 18-02-2020
+**Sted:**
+Ø22-508-1 og Ø29-609-3
+
+**Tidspunkt:**
+kl. 8:15 - 12:00
+
+**Tilstede:**
+Alle mødte op, dog kom Daniel og Villy lidt forsent.
+
+**Referat for dagen:**
+Gruppen mødtes og snakkede lidt om hvad de næste par skridt i projektet nu var. Mødet startede lidt tidligere end forventet, så vi fik hurtigt afklaret med vejleder hvad der er i vente de næste par uger og hvad vi skulle være færdig med nu her. Vi kom altså frem til, at der skulle tilføjes lidt til projektforslaget (midlertidig problemformulering og personlig motivation for projektet). Derudover skulle der udarbejdes nogle spørgsmål til TV2 ifb. med OL til fredag d. 21.
+Gruppen gik derefter i gang med at tilføje de manglende elementer til projektforslaget, og så i gang med spørgsmålene. 
+
+**Til næste tirsdag:**
+Projektforslaget er helt færdigt (sendt til vejleder inden fredag d. 21.)
+Påbegyndelse af inceptionsdokumentet.
+
+
+
+
+# Referat for 19-02-2020
+**Sted:**
+Ø30-508a-3
+
+**Tidspunkt:**
+kl. 10:15 - 
+
+**Tilstede:**
+Alle mødte op, dog kom Yusaf og Villy lidt forsent.
+
+**Referat for dagen:**
+Da VOP i denne uge er flyttet, har vi fået en ekstra dag (19/02) til at arbejde med projektet.
