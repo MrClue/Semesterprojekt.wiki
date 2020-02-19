@@ -52,3 +52,7 @@ Alle mødte op, dog kom Yusaf og Villy lidt forsent.
 
 **Referat for dagen:**
 Da VOP i denne uge er flyttet, har vi fået en ekstra dag (19/02) til at arbejde med projektet.
+Arbejdet i dag er gået med opstart af inceptionsdokumentet og snak om hvordan vi skal gribe den del an.
+
+**Til næste gang:**
+Samme som for i går.
