@@ -1,0 +1,1 @@
+Her er vores [gruppekontrakt.](https://syddanskuni-my.sharepoint.com/:w:/r/personal/sebni19_student_sdu_dk/Documents/Gruppe%2014%20-%20Semesterprojekt/Gruppekontrakt%20-%2014.docx?d=wa92ea65b81b2492c83df92fbfb9eda7c&csf=1&e=u8H7GX)
