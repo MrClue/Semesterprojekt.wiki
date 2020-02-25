@@ -48,7 +48,7 @@ Påbegyndelse af inceptionsdokumentet.
 kl. 10:15 - 
 
 **Tilstede:**
-Alle mødte op, dog kom Yusaf og Villy lidt forsent.
+Alle mødte, dog kom Yusaf og Villy lidt forsent.
 
 **Referat for dagen:**
 Da VOP i denne uge er flyttet, har vi fået en ekstra dag (19/02) til at arbejde med projektet.
@@ -56,3 +56,21 @@ Arbejdet i dag er gået med opstart af inceptionsdokumentet og snak om hvordan v
 
 **Til næste gang:**
 Samme som for i går.
+
+
+
+
+# Referat for 25-02-2020
+**Sted:**
+Ø22-508-1 og
+
+**Tidspunkt:**
+kl. 08:15 - 
+
+**Tilstede:**
+Alle mødte, dog kom Yusaf og Villy lidt forsent.
+
+**Referat for dagen:**
+
+
+**Til næste gang:**
