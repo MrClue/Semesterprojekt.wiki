@@ -68,9 +68,12 @@ Samme som for i går.
 kl. 08:15 - 
 
 **Tilstede:**
-Alle mødte, dog kom Yusaf og Villy lidt forsent.
+Alle mødte, dog kom Villy lidt for sent og Yusaf kom en del for sent.
 
 **Referat for dagen:**
+Det ugentlige møde blev afholdt hvor der blev afklaret en masse ting angående inceptionsdokumentet, bla. hvad nogle af afsnittene skulle indeholde osv. Gruppen gik derefter i gang med at lave spørgsmålene til mødet med TV2 d. 01/03.
+Der var efterfølgende lidt usikkerhed om hvad vi konkret skulle gå i gang med og vi viste ikke helt hvor vi skulle tage fat. Problemanalysen blev dog skrevet. Problemformulering + afgrænsning og forretnings analysen (hvor et resume skal medtages) blev efterfølgende påbegyndt. 
 
-
-**Til næste gang:**
+**Til næste næste tirdag:**
+Der er ikke vejledermøde som sædvanlig her.
+Forretnings analysen skal være færdig til søndag d. 01/03 , derfor kan resuméet nok godt være færdig til tirsdag d. 03/03.
