@@ -92,6 +92,7 @@ kl. 10:15 - 14:00
 Alle mødte.
 
 **Referat for dagen:**
-Gruppen lavede forretningsanalysen af TV2 færdig,
+Gruppen lavede forretningsanalysen af TV2 færdig. Gruppen begyndte derefter på den overordnede kravspecifikation, men der var igen noget usikkerhed om hvad den skulle indeholde. Vi føler derfor lidt at vi sidder fast, og er afhængige af noget afklaring først.
 
 **Til næste gang:**
+Få styr på nogle af de ting vi er usikre på.
