@@ -96,3 +96,22 @@ Gruppen lavede forretningsanalysen af TV2 færdig. Gruppen begyndte derefter på
 
 **Til næste gang:**
 Få styr på nogle af de ting vi er usikre på.
+
+
+
+
+# Referat for 02-03-2020
+**Sted:**
+Ø32-605-2
+
+**Tidspunkt:**
+kl. 10:15 - 14:00
+
+**Tilstede:**
+Daniel, Sebastian og Villy mødt. Yusaf er ude og rejse, mens Armin udeblev uden at give besked.
+
+**Referat for dagen:**
+Da undervisningen i dag var aflyst, arbejde vi videre på inceptionsdokumentet. Resume af forretningsanalysen blev lavet, der blev arbejdet lidt videre på use case, og begrebsdefinitioner + relevante eksisterende løsninger blev lavet. Arbejdet skrider generelt frem med rapporten, dog er der stadig nogle småting vi mangler afklaring på.
+
+**Til næste gang:**
+Vær klar til mødet med TV2 og få nogle ting på plads derfra.
