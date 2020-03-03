@@ -115,3 +115,22 @@ Da undervisningen i dag var aflyst, arbejde vi videre på inceptionsdokumentet. 
 
 **Til næste gang:**
 Vær klar til mødet med TV2 og få nogle ting på plads derfra.
+
+
+
+
+# Referat for 03-03-2020
+**Sted:**
+U174 og Ø32-609-3
+
+**Tidspunkt:**
+kl. 10:15 - 14:00
+
+**Tilstede:**
+Alle bortset fra Yusaf
+
+**Referat for dagen:**
+I dag var andet møde med TV2, som gik med uddybende spørgsmål til kravene, så vi kan få det lavet færdigt. Vi fik taget en masse noter under mødet, som vi kan bruge senere. Efter mødet arbejdede vi lidt videre. Der blev arbejdet videre med kravene, hvor et brugsmønsterdiagram blev lavet. Et tidsplan blev også konstrueret (Gant-diagram).
+
+**Til næste gang:**
+Få svar på nogle af de ting vi stadig er i tvivl om.
