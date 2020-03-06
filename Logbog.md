@@ -130,7 +130,26 @@ kl. 10:15 - 14:00
 Alle bortset fra Yusaf
 
 **Referat for dagen:**
-I dag var andet møde med TV2, som gik med uddybende spørgsmål til kravene, så vi kan få det lavet færdigt. Vi fik taget en masse noter under mødet, som vi kan bruge senere. Efter mødet arbejdede vi lidt videre. Der blev arbejdet videre med kravene, hvor et brugsmønsterdiagram blev lavet. Et tidsplan blev også konstrueret (Gant-diagram).
+I dag var andet møde med TV2, som gik med uddybende spørgsmål til kravene, så vi kan få det lavet færdigt. Vi fik taget en masse noter under mødet, som vi kan bruge senere. Efter mødet arbejdede vi lidt videre. Der blev arbejdet videre med kravene, hvor et brugsmønsterdiagram blev lavet. Et tidsplan blev også konstrueret (Gantt-diagram).
 
 **Til næste gang:**
 Få svar på nogle af de ting vi stadig er i tvivl om.
+
+
+
+
+# Referat for 06-03-2020
+**Sted:**
+Ø31-607-3
+
+**Tidspunkt:**
+kl. 10:15 - 14:00
+
+**Tilstede:**
+Alle bortset fra Yusaf
+
+**Referat for dagen:**
+Da vi ikke havde OL i dag, brugte vi dagen på projektet. Der blev arbejdet videre med kravspecifikationen hvor der blev lavet detaljerede beskrivelser af udvalgte, essentielle brugsmønstre. Derudover blev '5. Kritiske risici' lavet færdig.
+
+**Til næste gang:**
+Få svar på nogle af de ting vi fortsat er usikre på.
