@@ -153,3 +153,22 @@ Da vi ikke havde OL i dag, brugte vi dagen på projektet. Der blev arbejdet vide
 
 **Til næste gang:**
 Få svar på nogle af de ting vi fortsat er usikre på.
+
+
+
+
+# Referat for 10-03-2020
+**Sted:**
+Ø22-508-1 og Ø27-608-3
+
+**Tidspunkt:**
+kl. 08:15 - 14:00
+
+**Tilstede:**
+Alle bortset fra Villy. Armin kom dog 2 timer for sent.
+
+**Referat for dagen:**
+I dag havde vi møde for første gang i to uger, hvilket var tiltrængt. Gruppen havde en masse spørgsmål og fik da også afklaret langt de fleste ting. Det betød at gruppen kunne fortsætte arbejdet på de påbegyndte afsnit og begynde at skrive på nogle af de andre afsnit. I inceptionsdokumentet mangler nu: At lave kravspecifikationen færdig, supplerende krav, metoder i elaborationsfasen og lidt mere på konklusionen.
+
+**Til næste gang:**
+Få lavet poster til postersession d. 17/03 og muligvis skrevet lidt mere på dokumentet.
