@@ -172,3 +172,23 @@ I dag havde vi møde for første gang i to uger, hvilket var tiltrængt. Gruppen
 
 **Til næste gang:**
 Få lavet poster til postersession d. 17/03 og muligvis skrevet lidt mere på dokumentet.
+
+
+
+
+# Referat for 10-03-2020
+**Sted:**
+Alle sidder hjemme, kontakt via Discord
+
+**Tidspunkt:**
+kl. 15.00 - 
+
+**Tilstede:**
+Alle
+
+**Referat for dagen:**
+Der er sket meget siden sidste møde. Grundet den midlertidige lukning af SDU, er gruppen tvunget til at arbejde sammen på anden vis. Det sker i dag via Discord hvor vi ligger sidste hånd på inceptionsdokumentet, så det er klar til aflevering inden mandag d. 16/03 kl. 08:00. Postersession er aflyst, men i stedet skal grupperne reviewe hinandens dokumenter og give feedback på det. Gruppen har derfor ikke lavet nogen poster. Lukningen betyder så også at vejledermødet d. 17/03 ikke bliver afviklet på klassisk forstand. I skrivende stund er gruppen faktisk lidt i tvivl om hvad der præcis kommer til at ske den dag.
+Inceptionsdokumentet er færdigt.
+
+**Til næste gang:**
+Opstart af elaborationsfasen?
