@@ -181,14 +181,34 @@ Få lavet poster til postersession d. 17/03 og muligvis skrevet lidt mere på do
 Alle sidder hjemme, kontakt via Discord
 
 **Tidspunkt:**
-kl. 15.00 - 
+kl. 15.00 - 17.30
 
 **Tilstede:**
 Alle
 
 **Referat for dagen:**
 Der er sket meget siden sidste møde. Grundet den midlertidige lukning af SDU, er gruppen tvunget til at arbejde sammen på anden vis. Det sker i dag via Discord hvor vi ligger sidste hånd på inceptionsdokumentet, så det er klar til aflevering inden mandag d. 16/03 kl. 08:00. Postersession er aflyst, men i stedet skal grupperne reviewe hinandens dokumenter og give feedback på det. Gruppen har derfor ikke lavet nogen poster. Lukningen betyder så også at vejledermødet d. 17/03 ikke bliver afviklet på klassisk forstand. I skrivende stund er gruppen faktisk lidt i tvivl om hvad der præcis kommer til at ske den dag.
-Inceptionsdokumentet er færdigt.
+Inceptionsdokumentet er "færdigt". Sidste hånd bliver lagt på det efter vi har fået feedback fra review.
+
+**Til næste gang:**
+Ret vores inceptionsdokument til, når vi har fået feedback.
+
+
+
+
+# Referat for 17-03-2020
+**Sted:**
+Alle sidder hjemme, kontakt via Discord
+
+**Tidspunkt:**
+kl. 16.30 - 18.00
+
+**Tilstede:**
+Alle
+
+**Referat for dagen:**
+I dag skulle vi have haft postersession, men den er som bekendt blevet aflyst da SDU er lukket. Så for to af gruppemedlemmerne gik dagen med at reviewe andre gruppers inceptionsdokumenter, mens det for to andre gik med at rette lidt til i vores dokument baseret på de reviews vi fik. Vi havde fået en masse konstruktiv kritik + lidt inspiration fra de andres dokumenter. Mens der bliver rettet til her og der i dag, er planen at hele gruppen mødes på Discord og får rettet det sidste til i morgen/overmorgen.
+Der er opstået en smule forvirring om hvad vi skal til at i gang med nu. Vi er godt klar over at det er elaborationsfasen, men konkret hvad, er vi ikke helt klar over.
 
 **Til næste gang:**
 Opstart af elaborationsfasen?
