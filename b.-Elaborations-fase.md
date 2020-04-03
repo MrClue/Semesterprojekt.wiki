@@ -23,3 +23,8 @@
 # Scrum Artifacts
 > Scrum’s artifacts represent work or value to provide transparency and opportunities for inspection and adaptation. Artifacts defined by Scrum are specifically designed to maximize transparency of key information so that everybody has the same understanding of the artifact. (see [source](https://www.scrum.org/resources/what-is-scrum))
 
+## Product Backlog
+
+## Sprint Backlog
+
+## Increment
