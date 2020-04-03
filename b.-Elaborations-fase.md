@@ -5,4 +5,4 @@
 | [Yusaf Tareen](https://github.com/MrClue)  | Armin Alicajic  |
 |   | Daniel Tran  |
 |   | Sebastian Blohm  |
-|   | Villy Vu  |
+|   | [Villy Vu](https://github.com/Villyvu)  |
