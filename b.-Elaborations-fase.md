@@ -29,8 +29,12 @@
 > Scrum’s artifacts represent work or value to provide transparency and opportunities for inspection and adaptation. Artifacts defined by Scrum are specifically designed to maximize transparency of key information so that everybody has the same understanding of the artifact. (see [source](https://www.scrum.org/resources/what-is-scrum)).
 
 ## Product Backlog
-|Kommende krav til produktet|
-| ------------- | ------------- | ------------- |
+Kommende krav til produktet
+| Krav | Kategori  | Status | Prioritet |
+| ------------- | ------------- | ------------- | ------------- |
+| Funktionel database | ? | Ikke begyndt | Must |
+| Et login system | Brugsmønster | Begyndt | Should |
+
 
 ## Sprint Backlog
 
