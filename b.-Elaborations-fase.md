@@ -46,5 +46,6 @@
 | Se fuld kreditering | ? | Ikke begyndt | Should |
 
 ## Sprint Backlog
+Link til vores [Sprint Backlog](https://trello.com/b/DSBeX6s6/sprint-backlog).
 
 ## Increment
