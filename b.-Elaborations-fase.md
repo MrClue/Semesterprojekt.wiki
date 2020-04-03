@@ -8,7 +8,7 @@
 | | | [Villy Vu](https://github.com/Villyvu)  |
 
 # Scrum Events
-> Prescribed events are used in Scrum to create regularity and to minimize the need for meetings not defined in Scrum. All events are time-boxed. Once a Sprint begins, its duration is fixed and cannot be shortened or lengthened. The remaining events may end whenever the purpose of the event is achieved, ensuring an appropriate amount of time is spent without allowing waste in the process. (see [source](https://www.scrum.org/resources/what-is-scrum))
+> Prescribed events are used in Scrum to create regularity and to minimize the need for meetings not defined in Scrum. All events are time-boxed. Once a Sprint begins, its duration is fixed and cannot be shortened or lengthened. The remaining events may end whenever the purpose of the event is achieved, ensuring an appropriate amount of time is spent without allowing waste in the process. (see [source](https://www.scrum.org/resources/what-is-scrum)).
 ## Sprint
 
 ## Sprint Planning
@@ -21,7 +21,7 @@
 
 
 # Scrum Artifacts
-> Scrum’s artifacts represent work or value to provide transparency and opportunities for inspection and adaptation. Artifacts defined by Scrum are specifically designed to maximize transparency of key information so that everybody has the same understanding of the artifact. (see [source](https://www.scrum.org/resources/what-is-scrum))
+> Scrum’s artifacts represent work or value to provide transparency and opportunities for inspection and adaptation. Artifacts defined by Scrum are specifically designed to maximize transparency of key information so that everybody has the same understanding of the artifact. (see [source](https://www.scrum.org/resources/what-is-scrum)).
 
 ## Product Backlog
 
