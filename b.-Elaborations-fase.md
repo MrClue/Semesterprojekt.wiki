@@ -29,7 +29,9 @@
 > Scrum’s artifacts represent work or value to provide transparency and opportunities for inspection and adaptation. Artifacts defined by Scrum are specifically designed to maximize transparency of key information so that everybody has the same understanding of the artifact. (see [source](https://www.scrum.org/resources/what-is-scrum)).
 
 ## Product Backlog
-Kommende krav til produktet
+> I 1. iteration af elaborationsfasen kan man gøre brug af et af SCRUM’s mange værktøjer for at afhjælpe processen bedst muligt. En ting SCRUM kan bidrage med er project backlog. En project backlog er et skema hvor alle de kendte krav opstilles, hvilken kategori kravet falder under, samt status og det givne kravs prioritet. Listen er dynamisk, hvilket vil sige at der hele tiden kan tilføjes krav til project backlog’en. Notationen i ’prioritet’ er den samme som i MoSCoW modellen.
+
+**Kommende krav til produktet**
 | Krav | Kategori  | Status | Prioritet |
 | ------------- | ------------- | ------------- | ------------- |
 | Funktionel database | ? | Ikke begyndt | Must |
