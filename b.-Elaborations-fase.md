@@ -1,6 +1,6 @@
 # Rollefordeling (SCRUM)
 
-| Product Owner | Scrum Master  | Team |
+| Product Owner | Scrum Master  | Development Team |
 | ------------- | ------------- | ------------- |
 | | [Yusaf Tareen](https://github.com/MrClue)  | Armin Alicajic  |
 | | | Daniel Tran  |
