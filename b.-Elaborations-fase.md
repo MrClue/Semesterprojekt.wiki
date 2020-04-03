@@ -30,7 +30,8 @@
 
 ## Product Backlog
 |Kommende krav til produktet|
-|----|
+| ------------- | ------------- | ------------- |
+
 ## Sprint Backlog
 
 ## Increment
