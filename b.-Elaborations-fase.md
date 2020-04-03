@@ -14,7 +14,7 @@
 ### Sprint #1
 **Forløb:**
 * Lære at benytte Scrum.
-* 
+* Opstille krav til produkt.
 
 ## Sprint Planning
 
