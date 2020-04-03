@@ -2,9 +2,9 @@
 
 | Product Owner | Scrum Master  | Development Team |
 | ------------- | ------------- | ------------- |
-| | [Yusaf Tareen](https://github.com/MrClue)  | Armin Alicajic  |
-| | | Daniel Tran  |
-| | | Sebastian Blohm  |
+| | [Yusaf Tareen](https://github.com/MrClue)  | [Armin Alicajic](https://github.com/Azzi132)  |
+| | | [Daniel Tran](https://github.com/Drandoss)  |
+| | | [Sebastian Blohm](https://github.com/sebab1)  |
 | | | [Villy Vu](https://github.com/Villyvu)  |
 
 # Scrum Events
