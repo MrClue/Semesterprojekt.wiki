@@ -1,7 +1,9 @@
 Rollefordeling (SCRUM)
 
 Scrum Master: Yusaf Tareen.
-| First Header  | Second Header |
+| Scrum Master  | Team |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Yusaf Tareen  | Armin Alicajic  |
+|   | Daniel Tran  |
+|   | Sebastian Blohm  |
+|   | Villy Vu  |
