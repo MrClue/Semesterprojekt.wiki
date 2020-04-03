@@ -2,7 +2,7 @@
 
 | Scrum Master  | Team |
 | ------------- | ------------- |
-| Yusaf Tareen  | Armin Alicajic  |
+| [Yusaf Tareen](https://github.com/MrClue)  | Armin Alicajic  |
 |   | Daniel Tran  |
 |   | Sebastian Blohm  |
 |   | Villy Vu  |
