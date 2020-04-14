@@ -1,3 +1,6 @@
+# Projekt Rapport
+Her finder du vores [elaborations dokument](https://syddanskuni-my.sharepoint.com/:w:/r/personal/sebni19_student_sdu_dk/Documents/Gruppe%2014%20-%20Semesterprojekt/Krediteringssystem%20-%20Rapport/Krediteringssystem%20-%20Rapport.docx?d=w8c21f41f391340fe9741cfe7b13b9c0d&csf=1&web=1&e=LJ3i6t).
+
 # Scrum Roles
 
 | Product Owner | Scrum Master  | Development Team |
