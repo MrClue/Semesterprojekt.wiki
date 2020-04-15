@@ -6,9 +6,9 @@ Her finder du vores [elaborations dokument](https://syddanskuni-my.sharepoint.co
 | Product Owner | Scrum Master  | Development Team |
 | ------------- | ------------- | ------------- |
 |Alle | [Yusaf Tareen](https://github.com/MrClue)  | [Armin Alicajic](https://github.com/Azzi132)  |
-|... | | [Daniel Tran](https://github.com/Drandoss)  |
-|...| | [Sebastian Blohm](https://github.com/sebab1)  |
-|... | | [Villy Vu](https://github.com/Villyvu)  |
+|- | | [Daniel Tran](https://github.com/Drandoss)  |
+|-| | [Sebastian Blohm](https://github.com/sebab1)  |
+|- | | [Villy Vu](https://github.com/Villyvu)  |
 
 # Scrum Events
 > Prescribed events are used in Scrum to create regularity and to minimize the need for meetings not defined in Scrum. All events are time-boxed. Once a Sprint begins, its duration is fixed and cannot be shortened or lengthened. The remaining events may end whenever the purpose of the event is achieved, ensuring an appropriate amount of time is spent without allowing waste in the process. (see [source](https://www.scrum.org/resources/what-is-scrum)).
