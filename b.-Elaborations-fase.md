@@ -38,10 +38,10 @@ Her finder du vores [elaborations dokument](https://syddanskuni-my.sharepoint.co
 | Krav | Kategori  | Status | Prioritet |
 | ------------- | ------------- | ------------- | ------------- |
 | Funktionel database | Supplerende krav | - | Must |
-| Opret kreditering | Brugsmønster | Begyndt | Must |
-| Søgning | Brugsmønster | Begyndt | Must |
-| Slette kreditering | Brugsmønster  | Begyndt | Must |
-| Et login system | Brugsmønster | Begyndt | Should |
+| Opret kreditering | Brugsmønster | Færdig | Must |
+| Søgning | Brugsmønster | Færdig | Must |
+| Slette kreditering | Brugsmønster  | Færdig | Must |
+| Et login system | Brugsmønster | Færdig | Should |
 | Rediger kreditering | Krav | - | Should |
 | Se fuld kreditering | Krav | - | Should |
 | Eksporter data | Krav | - | Could |
