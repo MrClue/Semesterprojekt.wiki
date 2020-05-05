@@ -40,13 +40,13 @@ Her finder du vores [elaborations dokument](https://syddanskuni-my.sharepoint.co
 | Funktionel database | Supplerende krav | - | Must |
 | Opret kreditering | Brugsmønster | Begyndt | Must |
 | Søgning | Brugsmønster | Begyndt | Must |
-| Slette kreditering | Brugsmønster  | - | Must |
-| Et login system | Brugsmønster | - | Should |
+| Slette kreditering | Brugsmønster  | Begyndt | Must |
+| Et login system | Brugsmønster | Begyndt | Should |
 | Rediger kreditering | Krav | - | Should |
 | Se fuld kreditering | Krav | - | Should |
 | Eksporter data | Krav | - | Could |
 | Importer data | Krav | - | Could |
-| Flot GUI | Supplerende krav | - | Want |
+| Flot GUI | Supplerende krav | Begyndt | Want |
 
 ## Sprint Backlog
 Link til vores [Sprint Backlog](https://trello.com/b/DSBeX6s6/sprint-backlog).
