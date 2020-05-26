@@ -1,1 +1,1 @@
-Her finder du vores [inceptionsdokument](https://syddanskuni-my.sharepoint.com/:w:/r/personal/sebni19_student_sdu_dk/Documents/Gruppe%2014%20-%20Semesterprojekt/Inceptionsdokument%20-%20Gruppe%2014.docx?d=wbbad21dda6bd4a0b94b5a639cac63e5c&csf=1&e=HQZcwG)
+Her finder du vores [inceptionsdokument](https://syddanskuni-my.sharepoint.com/:w:/r/personal/sebni19_student_sdu_dk/_layouts/15/Doc.aspx?sourcedoc=%7B11C9EFA2-C149-4AC1-B84F-A642C261B233%7D&file=Inceptionsdokument%20-%20Gruppe%2014.docx&action=default&mobileredirect=true)
